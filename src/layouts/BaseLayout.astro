@@ -50,6 +50,7 @@ const jsonLd = JSON.stringify({
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
+    {canonicalURL && <link rel="canonical" href={canonicalURL.toString()} />}
     {canonicalURL && <meta property="og:url" content={canonicalURL.toString()} />}
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content={title} />
